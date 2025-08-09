@@ -1,0 +1,3 @@
+search_engine: duckduckgo
+max_depth: 3
+vector_store: ./src/data/vectors.faiss

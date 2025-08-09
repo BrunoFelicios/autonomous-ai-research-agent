@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+httpx
+beautifulsoup4
+langchain
+faiss-cpu
+transformers
+reportlab
+pydantic
+pytest
